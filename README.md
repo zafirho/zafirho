@@ -21,8 +21,8 @@ your privacy: no ads, no accounts, no tracking.
     <td>
       <b><a href="https://github.com/zafirho/NudgeReplay">NudgeReplay</a></b> — <i>your MSN webcam recordings, back to life</i><br>
       Converts old MSN Messenger webcam recordings (<code>.ml20</code>, <code>.vc</code>, <code>.udp</code>) into MP4,
-      keeps audio in sync, recovers damaged files and repairs frozen frames in any video.<br>
-      <a href="https://github.com/zafirho/NudgeReplay/releases/latest">⬇ Download</a>
+      keeps audio in sync, recovers what it can from damaged files and can repair frozen frames in any video.<br>
+      <a href="https://apps.microsoft.com/detail/9NSND1H7BHTX?cid=github-profile"><b>Get it from the Microsoft Store</b></a> · <a href="https://github.com/zafirho/NudgeReplay/releases/latest">⬇ Portable zip</a>
     </td>
   </tr>
   <tr>
